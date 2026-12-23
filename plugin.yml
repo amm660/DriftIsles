@@ -1,0 +1,7 @@
+name: DriftIsles
+version: '1.0'
+main: me.drift.DriftIsles
+commands:
+  isle:
+    description: Drift Isles island commands
+api-version: '26.3'
